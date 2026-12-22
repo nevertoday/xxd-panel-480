@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 480｜Geometric Cut-Out Page: keeps the photo above and distils its subject into a modernist geometric cut-out illustration on a warm-white ground. Slightly tilted trapezoids, circles and arc-cut planes overlap in contourless hard-edged flat fills without gradients, pairing photo-derived main blocks, soft pastels and vivid accents at high-key lightness. Clustered low on the central axis with ample empty space and even margins, a concrete top-left title balances vertical right and lower-left book-label captions in illustration hues, any language, simplified Chinese when used, no reflections. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-480 or asks for a geometric cut-out, flat overlapping shapes or restrained book-design poster from a photo.",
+  "short_description": "几何剪贴页：把照片主体收成暖白底上无轮廓平涂的梯形圆弧剪贴，配对角留白书页排字",
+  "zh-CN": {
+    "name": "几何剪贴页",
+    "tagline": "把照片主体收成暖白底上无轮廓平涂的几何剪贴，配对角展签式书页排字。",
+    "look": "上半留着原照片的真实摄影风貌，里面的物件、动作和场景都还是拍摄时的样子。下半换成暖白底色上的现代主义几何剪贴插画：照片主体被提炼概括为曲直对置的微倾梯形、圆与弧切面，用无轮廓的硬边平涂和实色叠压画出来，不用渐变，全靠锐利的剪裁边缘和前后遮挡让主体显形；色相跟着照片变化，整体锁定高调，稳重的主色块搭配粉彩柔调和鲜亮点缀，冷暖错落，洁净通透，带出温暖轻盈、怀旧松弛的气息。图形聚拢在中轴偏下处，整组只占下半中央一小块，空白明显多于图文，四周留出清楚匀齐的页边距，图画和文字都不碰画边，空白处不添加任何装饰。版心左上角横排短标题，取自照片里具体的物件、动作或地点，右上和左下旁分列竖排题签注释与极小图注，文字不限语种，用到中文时一律写简体，不写感悟，字色取自插画，像书脊展签上的字那样随照片情绪变化，对角配重成非对称均衡，形成克制诗意的书籍装帧感。",
+    "traits": [
+      "暖白底几何剪贴",
+      "曲直对置的梯形与圆弧",
+      "无轮廓硬边实色叠压",
+      "高调粉彩与鲜亮点缀",
+      "中轴偏下小块与宽页边",
+      "对角书脊展签式排字"
+    ],
+    "good": [
+      "轮廓与色块分明的食物和器物：木盘上的水果派、窗边花瓶、野餐花篮、阳光下的台灯与杯盏",
+      "姿态清楚的人或动物：花田里戴草帽的人、窗台静坐的橘猫、骑单车的背影、水边立着的白鹭",
+      "结构简洁、冷暖色清爽的建筑局部：彩色拱门、砖墙圆窗、白墙楼梯、阳台上晾晒的织物",
+      "层次清楚、有一处锚点的风景：花田里的孤树、草坡上的小屋、海面单帆、夕阳下的山谷"
+    ],
+    "poor": [
+      "想保留柔和渐变、立体明暗、细腻写实质感，或把下半仍留成照片的需求",
+      "想要描黑轮廓线、深暗低明度配色，或在空白处添加纹样装饰的需求",
+      "人物众多、前景杂乱、提炼不出清晰几何主体的拥挤画面",
+      "想要满版铺满、图文贴到画边，或配抒情感悟类文案的需求"
+    ]
+  },
+  "en": {
+    "name": "Geometric Cut-Out Page",
+    "tagline": "Distils your photo into contourless flat geometric cut-outs on warm white, framed like a quiet book page.",
+    "look": "The upper half keeps the photograph as it was taken, with its objects, actions and setting intact. The lower half becomes a modernist geometric cut-out illustration on a warm-white ground: the photo's subject is distilled into slightly tilted trapezoids, circles and arc-cut planes in straight-versus-curved interplay, rendered with contourless hard-edged flat fills and opaque overlapping layers without gradients, so crisp cut-out edges and overlap bring the subject into form; hues follow the photo at high-key lightness, pairing grounded main blocks with soft pastels and vivid accents in warm-cool interplay, clean and clear, conveying warmth, airiness and relaxed nostalgia. The shapes cluster low on the central axis on a small central patch of the lower half, with empty space clearly outweighing the content, clear even margins all around, nothing touching the edges and nothing decorative added to empty areas. A short horizontal title sits at the upper left of the inner frame naming a concrete object, action or place from the photo, balanced diagonally by a vertical label-style caption at the upper right and a tiny vertical note beside the lower left; text may be in any language, in simplified characters when Chinese is used, with no reflections, coloured from the illustration and styled like book-spine or gallery-label lettering shifting with the photo's mood in a restrained, poetic book-design aesthetic.",
+    "traits": [
+      "Warm-white geometric cut-out",
+      "Tilted trapezoids, circles and arcs",
+      "Contourless opaque flat fills",
+      "High-key pastels and vivid accents",
+      "Low central cluster and wide margins",
+      "Diagonal book-label typography"
+    ],
+    "good": [
+      "Food and objects with distinct shapes and colour blocks: a fruit tart on a wooden board, a vase by a window, a picnic basket, a sunlit desk lamp and cups",
+      "A person or animal with a clear posture: someone holding a straw hat in flowers, a ginger cat on a windowsill, a cyclist from behind, an egret by water",
+      "Clean architectural details with fresh warm-cool colour: a painted arched door, a round brick window, sunlit plaster steps, laundry on a balcony",
+      "Layered landscapes with one clear focal anchor: a lone tree in a blossom field, a hillside cottage, a single sailboat on calm water, a sunlit valley"
+    ],
+    "poor": [
+      "Requests for soft gradients, dimensional shading, fine photographic detail or a photographic lower half",
+      "Requests for dark outlines, low-key dark palettes or decorative patterns in the empty ground",
+      "Crowded scenes with many people or heavy clutter where no clear geometric subject emerges",
+      "Requests for a full-bleed layout, graphics touching the edges or sentimental reflection copy"
+    ]
+  },
+  "ja": {
+    "name": "幾何切り貼りの頁",
+    "tagline": "写真の主体を暖かな白地の輪郭ない幾何の切り貼りにまとめ、書物の頁のように余白と文字を組みます。",
+    "look": "上半分は撮られたままの写真で、写っている物や動き、場の佇まいがそのまま残ります。下半分は暖かみのある白地に組むモダニズムの幾何切り貼りイラストになり、写真の主体を直線と曲線が向かい合うわずかに傾いた台形・円・弧の切面へと要約し、輪郭線のない硬質なべた塗りと不透明な面の重なりだけでグラデーションを使わず、鋭い切り口と重なりで主体を立ち上げます。色相は写真に合わせて変わり、明るいハイキーに保ちながら落ち着いた主面へ柔らかなパステル調と鮮やかな差し色を寒暖織り交ぜて重ね、澄んで抜けるように、温かさと軽やかさ、懐かしく肩の力の抜けた気配を伝えます。図形は中軸のやや下に集め、全体が下半分の真ん中に小さく収まって余白が図と文字より明らかに広くなるよう、周囲に揃った余白を保って端には何も触れさせず、空白に飾りは足しません。版面の左上には写真の具体的な物・動き・場所から取った短い横書きの題を置き、右上と左下の脇には縦書きの題箋風の注とごく小さなキャプションを配して対角で非対称に釣り合わせ、言語は自由で中国語を使うときは簡体字のみ、感想は書かず、絵から取った色で背表紙や展示ラベルのように写真の気分に沿う文字とし、節度ある詩的な装丁の佇まいにまとめます。",
+    "traits": [
+      "暖かな白地の幾何切り貼り",
+      "傾いた台形と円・弧の対比",
+      "輪郭のない硬質なべた重ね",
+      "ハイキーのパステルと差し色",
+      "中軸やや下の小塊と広い余白",
+      "対角に配す書物風の文字組"
+    ],
+    "good": [
+      "形と色面がはっきりした食べ物や器物：木皿のフルーツタルト、窓辺の花瓶、ピクニックバスケット、日差しの卓上ランプと器",
+      "姿勢や輪郭の分かりやすい人や動物：花畑で麦わら帽子を持つ後ろ姿、窓辺に座る茶トラ猫、自転車の後ろ姿、水辺の白鷺",
+      "構造が簡潔で寒暖の色が澄んだ建築の一部：彩色のアーチ扉、煉瓦壁の丸窓、日の当たる漆喰の階段、ベランダの布",
+      "層が明快で要が一つある風景：花畑の一本木、丘の小屋、穏やかな海の一艘の帆船、夕日の谷"
+    ],
+    "poor": [
+      "滑らかなグラデーション、立体的な陰影、細密な写実描写、または下半分も写真のままにしたい場合",
+      "黒い輪郭線、暗く沈んだ低明度の配色、または余白への装飾模様を求める場合",
+      "人や物がぎっしり重なり、すっきりした幾何の主体を取り出せない雑然とした場面",
+      "画面いっぱいに広げたい、絵や文字を端に付けたい、抒情的な感想文を入れたい場合"
+    ]
+  },
+  "ko": {
+    "name": "기하 오려붙임 페이지",
+    "tagline": "사진 속 주체를 따뜻한 흰 바탕의 윤곽 없는 기하 오려붙임으로 요약해 여백 있는 책 페이지처럼 엮습니다.",
+    "look": "위쪽은 찍힌 그대로의 사진이라 그 안의 사물과 동작, 공간의 분위기가 그대로 남습니다. 아래쪽은 따뜻한 흰 바탕 위의 모더니즘 기하 오려붙임 일러스트로 바뀌어, 사진의 주체를 직선과 곡선이 마주하는 살짝 기운 사다리꼴과 원, 호의 절단면으로 요약하고, 윤곽선 없는 또렷한 단색 면칠과 불투명한 색면 겹침만으로 그라데이션 없이 날카로운 재단 경계와 가림을 통해 주체를 드러냅니다. 색상은 사진을 따라 달라지되 밝은 하이키를 유지해 차분한 주 색면에 부드러운 파스텔 톤과 선명한 포인트 색을 한난이 어긋나게 짝지어 맑고 트인 인상으로 따뜻하고 가벼우며 아련하고 편안한 정서를 전합니다. 도형은 중심축 아래쪽에 모아 전체가 아래쪽 한가운데 작은 구역만 차지하고 빈 공간이 그림과 글자보다 뚜렷이 많도록 하며, 둘레에 또렷하고 고른 여백을 두어 아무것도 가장자리에 닿지 않고 빈 바탕에 장식을 더하지 않습니다. 판면 왼쪽 위에는 사진의 구체적인 사물·동작·장소를 적은 짧은 가로 제목을 두고, 오른쪽 위와 왼쪽 아래 곁에는 세로 제첨 주석과 아주 작은 세로 설명을 나누어 대각선으로 비대칭 균형을 맞추며, 언어는 가리지 않되 중국어를 쓸 때는 간체로만 적고 감상은 쓰지 않으며, 그림에서 가져온 색으로 책등이나 전시 라벨처럼 사진의 정서에 맞춰 절제되고 시적인 북디자인 미감을 이룹니다.",
+    "traits": [
+      "따뜻한 흰 바탕 기하 오려붙임",
+      "기운 사다리꼴과 원·호의 대비",
+      "윤곽 없는 단색 불투명 겹침",
+      "하이키 파스텔과 선명한 포인트",
+      "중심축 아래 작은 묶음과 넓은 여백",
+      "대각선 책등·전시 라벨식 조판"
+    ],
+    "good": [
+      "윤곽과 색면이 또렷한 음식과 사물: 나무 도마 위의 과일 타르트, 창가 화병, 피크닉 꽃바구니, 햇빛 든 탁상 조명과 잔",
+      "자세가 분명한 사람이나 동물: 꽃밭에서 밀짚모자를 잡은 뒷모습, 창가에 앉은 치즈 고양이, 자전거 탄 뒷모습, 물가의 백로",
+      "구조가 간결하고 한난 색이 산뜻한 건축 일부: 색칠된 아치 문, 벽돌벽 둥근 창, 햇빛 비치는 회반죽 계단, 발코니에 널린 천",
+      "층위가 분명하고 중심이 하나인 풍경: 꽃밭 속 외로운 나무, 언덕 위 작은 집, 잔잔한 바다의 돛단배 한 척, 해 질 녘 골짜기"
+    ],
+    "poor": [
+      "부드러운 그라데이션, 입체 명암, 세밀한 사실 묘사, 또는 아래쪽도 사진으로 두고 싶은 경우",
+      "검은 윤곽선, 어둡고 낮은 명도의 배색, 또는 빈 바탕에 장식 무늬를 넣고 싶은 경우",
+      "사람이 많거나 잡동사니가 겹쳐 또렷한 기하 주체를 추려 내기 어려운 번잡한 장면",
+      "화면을 가득 채우거나 그림과 글자가 가장자리에 닿길 원하거나 서정적인 감상문을 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "صفحة القصاصات الهندسية",
+    "tagline": "يختزل عنصر صورتك في قصاصات هندسية مسطّحة بلا حدود على أرضية بيضاء دافئة، منسّقة كصفحة كتاب هادئة.",
+    "look": "يبقى النصف العلوي الصورة الفوتوغرافية كما التُقطت، بما فيها من أشياء وحركة ومكان. ويتحول النصف السفلي إلى رسم حداثي من القصاصات الهندسية على أرضية بيضاء دافئة: يُختزل موضوع الصورة في أشكال شبه منحرفة مائلة قليلاً ودوائر ومقاطع قوسية يتقابل فيها المستقيم والمنحني، بتعبئة مسطّحة حادّة الحواف بلا خطوط محيطة وبمساحات مصمتة متراكبة من دون تدرجات، بحيث تبرز حواف القص الحادّة والتداخل ملامح العنصر؛ وتتبدل الدرجات اللونية تبعاً للصورة مع الحفاظ على إضاءة عالية، حيث تقترن الكتل الأساسية الرصينة بألوان باستيل ناعمة ولمسات زاهية في تبادل دافئ وبارد، نقي وصافٍ، ينقل إحساساً بالدفء والخفة والحنين الهادئ. وتتجمع الأشكال أسفل المحور الوسط لتشغل رقعة صغيرة في منتصف النصف السفلي، فيغلب الفراغ بوضوح على الرسم والنص، مع هوامش متساوية واضحة من كل جانب من دون أن يلامس شيء الحواف أو تُضاف أي زخارف في المساحات الفارغة. وفي أعلى يسار متن الصفحة يُوضع عنوان أفقي قصير يسمّي شيئاً أو فعلاً أو مكاناً محدداً من الصورة، يقابله قطرياً تعليق عمودي على هيئة بطاقة في أعلى اليمين وملاحظة عمودية بالغة الصغر إلى جانب أسفل اليسار في توازن غير متناظر؛ والنص متاح بأي لغة وبالصينية المبسّطة عند استخدام الصينية، بلا خواطر وجدانية، ملوّناً من ألوان الرسم وبأسلوب حروف كعوب الكتب وبطاقات المعارض التي تواكب مزاج الصورة في جمالية إخراج كتب رصينة وشاعرية.",
+    "traits": [
+      "قصاصات هندسية على بياض دافئ",
+      "أشكال شبه منحرفة ودوائر وأقواس",
+      "تعبئة مسطّحة مصمتة بلا حدود",
+      "باستيل عالي الإضاءة ولمسات زاهية",
+      "تجمّع وسطي منخفض وهوامش واسعة",
+      "نصوص قطرية كبطاقات الكتب"
+    ],
+    "good": [
+      "أطعمة وأغراض واضحة الشكل والمساحات اللونية: فطيرة فاكهة على لوح خشبي، مزهرية قرب نافذة، سلة نزهة، مصباح مكتب وفناجين تحت الشمس",
+      "شخص أو حيوان بوضع واضح: شخص يمسك قبعة قش وسط الزهور، قطة برتقالية جالسة على حافة نافذة، راكب دراجة من الخلف، بلشون قرب الماء",
+      "تفاصيل معمارية بسيطة بألوان دافئة وباردة صافية: باب مقوّس مطلي، نافذة دائرية في جدار طوب، درجات جصية مشمسة، أقمشة على شرفة",
+      "مناظر طبيعية واضحة الطبقات مع نقطة ارتكاز واحدة: شجرة وحيدة في حقل أزهار، كوخ على تل، مركب شراعي منفرد في ماء هادئ، وادٍ عند الغروب"
+    ],
+    "poor": [
+      "طلب التدرجات الناعمة أو التظليل المجسّم أو التفاصيل الفوتوغرافية الدقيقة أو إبقاء النصف السفلي صورة",
+      "طلب الخطوط المحيطة الداكنة أو الألوان القاتمة منخفضة الإضاءة أو إضافة زخارف في الفراغ",
+      "مشاهد مزدحمة بأشخاص كثر أو فوضى متراكمة لا يمكن اختزالها إلى شكل هندسي واضح",
+      "طلب ملء المساحة بالكامل أو ملامسة الحواف أو كتابة عبارات وجدانية وخواطر"
+    ]
+  }
+}
