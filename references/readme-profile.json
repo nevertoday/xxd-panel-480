@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 480｜Geometric Cut-Out Page: keeps the photo above and distils its subject into a modernist geometric cut-out illustration on a warm-white ground. Slightly tilted trapezoids, circles and arc-cut planes overlap in contourless hard-edged flat fills without gradients, pairing photo-derived main blocks, soft pastels and vivid accents at high-key lightness. Clustered low on the central axis with ample empty space and even margins, a concrete top-left title balances vertical right and lower-left book-label captions in illustration hues, any language, simplified Chinese when used, no reflections. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-480 or asks for a geometric cut-out, flat overlapping shapes or restrained book-design poster from a photo.",
-  "short_description": "几何剪贴页：把照片主体收成暖白底上无轮廓平涂的梯形圆弧剪贴，配对角留白书页排字",
+  "short_description": "斜切梯形块·无轮廓平涂·郊游明信片：把照片主体收成暖白底上无轮廓平涂的梯形圆弧剪贴，配对角留白书页排字",
   "zh-CN": {
-    "name": "几何剪贴页",
+    "name": "斜切梯形块·无轮廓平涂·郊游明信片",
+    "old_name": "几何剪贴页",
+    "open": "不用描黑边，光靠彩纸片互相压着就能显出形状。整个场景收在中间一小块里，对角再排上几行细字。",
+    "points": [
+      {
+        "title": "把虚化背景剪成衬纸",
+        "text": "枝头蓝鸟那张，原图背后本是一片糊开的暖棕背景，画里把它剪成了浅黄、浅蓝这些淡色片，树枝和叶子都探出了边。远处的背景当了贴身衬纸，把蓝头橙胸的小鸟往前托了出来。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "一根细线领着视线走",
+        "text": "草地放风筝那张，原本隐形的风筝线被拉成了一根笔直的蓝线，蓝风筝独个儿冲出绿块，挂在上方。你的视线会先落在风筝上，再顺着这根斜线滑到放风筝的人手里。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "图形定在中轴偏下的位置，只占版面三成左右，同时写明不要描边和渐变，只靠色块互相叠压。图形收紧了，素底才能衬得出硬边剪裁，再拿对角的小字把重心拉平。",
+    "trick_prompt": "暖白底几何剪贴插画，无描边无渐变，主体化为斜切梯形与圆弧色块实色叠压；图形聚在中轴偏下占三成，左上横排标题，右上左下竖字对角配重。",
+    "when": "色块分得开的生活照：草坪上奔跑的人、蓝天下的花田，或者枝头的小鸟。",
     "tagline": "把照片主体收成暖白底上无轮廓平涂的几何剪贴，配对角展签式书页排字。",
     "look": "上半留着原照片的真实摄影风貌，里面的物件、动作和场景都还是拍摄时的样子。下半换成暖白底色上的现代主义几何剪贴插画：照片主体被提炼概括为曲直对置的微倾梯形、圆与弧切面，用无轮廓的硬边平涂和实色叠压画出来，不用渐变，全靠锐利的剪裁边缘和前后遮挡让主体显形；色相跟着照片变化，整体锁定高调，稳重的主色块搭配粉彩柔调和鲜亮点缀，冷暖错落，洁净通透，带出温暖轻盈、怀旧松弛的气息。图形聚拢在中轴偏下处，整组只占下半中央一小块，空白明显多于图文，四周留出清楚匀齐的页边距，图画和文字都不碰画边，空白处不添加任何装饰。版心左上角横排短标题，取自照片里具体的物件、动作或地点，右上和左下旁分列竖排题签注释与极小图注，文字不限语种，用到中文时一律写简体，不写感悟，字色取自插画，像书脊展签上的字那样随照片情绪变化，对角配重成非对称均衡，形成克制诗意的书籍装帧感。",
     "traits": [
